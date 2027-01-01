@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" method="get">
+        <label for="name">Name : </label>
+        <input type="text" name="stuName" id="name">
+        <br><br>
+        <label for="email">Email : </label>
+        <input type="email" name="stuEmail" id="email">
+        <br><br>
+        <label for="password">Password : </label>
+        <input type="password" name="stuPassword" id="password">
+        <br><br>
+        <label for="phone">Phone : </label>
+        <input type="number" name="stuPhone" id="phone">
+        <br><br>
+        <label for="passport">Passport : </label>
+        <input type="file" accept="image/*" name="stuPassport" id="passport">
+        <br><br>
+        <label for="year">Year</label>
+        <select name="" id="">
+            <option value="">Choose Year</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Fourth Year</option>
+            <option value="5">Final Year</option>
+        </select>
+        <br><br>
+        <label for="">Gender</label>
+        <br>
+        <input type="radio" name="gender" value="Male" id="male"><label for="male">Male</label>
+        <input type="radio" name="gender" value="Female" id="female"><label for="female">Female</label>
+        <br><br>
+        <label for="">Hobby</label>
+        <br>
+        <input type="checkbox" name="singing" value="singing" id="singing"><label for="singing">Singing</label>
+        <input type="checkbox" name="reading" value="reading" id="reading"><label for="reading">Reading</label>
+        <input type="checkbox" name="swmming" value="swmming" id="swmming"><label for="swmming">Swimming</label>
+        <input type="checkbox" name="football" value="football" id="football"><label for="football">Football</label>
+        <br><br>
+        <label for="address">Address</label>
+        <textarea name="stuAddress" id="address" rows="10" cols="30"></textarea>
+        <br><br>
+        <input type="time" name="" id="">
+        <input type="date" name="" id="">
+        <input type="month" name="" id="">
+        <input type="color" name="" id="">
+        <input type="text" name="" id="" required>
+        <br><br>
+        <input type="text" name="" id="" value="Mandalay">
+        <input type="text" name="" id="" value="Yangon" readonly>
+        <input type="text" name="ph" id="" placeholder="09-xxxxxxxxx">
+        <br><br>
+        <button>Save</button>
+    </form>
+</body>
+</html>
